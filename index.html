@@ -1,0 +1,5 @@
+<!doctype html><html><head><meta charset="utf-8"><title>ABC iview</title><link rel="stylesheet" href="css/style.css"></head>
+<body><div class="wrap"><h1>ABC iview</h1><div class="cat">Бесплатно</div><button onclick="openService()">Открыть видеосервис</button>
+<div class="note">OK — открыть · BACK — назад · доступность зависит от страны и модели приставки</div></div>
+<script>var serviceUrl="https://iview.abc.net.au";function openService(){window.location.href=serviceUrl;}
+document.onkeydown=function(e){e=e||window.event;var k=e.keyCode;if(k===13)openService();if(k===8||k===27||k===461)history.back();return false;};</script></body></html>

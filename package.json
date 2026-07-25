@@ -1,0 +1,35 @@
+﻿{
+    "name":  "abc-iview",
+    "version":  "1.0.0",
+    "description":  "ABC iview вЂ” РѕС‚РґРµР»СЊРЅРѕРµ Classic-РїСЂРёР»РѕР¶РµРЅРёРµ РґР»СЏ Ministra",
+    "author":  {
+                   "name":  "VOSTOK TV FM"
+               },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/vostoktvfm/abc-iview.git"
+                   },
+    "dependencies":  {
+
+                     },
+    "config":  {
+                   "type":  "app",
+                   "category":  "video",
+                   "backgroundColor":  "#101426",
+                   "name":  "ABC iview",
+                   "legacy":  true,
+                   "description":  "Р‘РµСЃРїР»Р°С‚РЅРѕ",
+                   "icons":  {
+                                 "paths":  {
+                                               "480":  "img/icons/",
+                                               "576":  "img/icons/",
+                                               "720":  "img/icons/",
+                                               "1080":  "img/icons/"
+                                           },
+                                 "states":  {
+                                                "normal":  "2015.png",
+                                                "active":  "2015.focus.png"
+                                            }
+                             }
+               }
+}
